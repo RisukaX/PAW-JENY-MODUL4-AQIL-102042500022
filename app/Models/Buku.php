@@ -12,11 +12,12 @@ class Buku extends Model
     protected $table = 'buku';
 
     protected $fillable = [
-        'judul',
-        'penulis',
-        'penerbit',
-        'tahun_terbit',
-        'stok',
+    'judul',
+    'penulis',
+    'penerbit',
+    'tahun_terbit',
+    'stok',
+    'cover',
         // TODO 2: Tambahkan kolom 'cover' pada properti $fillable
     ];
 
