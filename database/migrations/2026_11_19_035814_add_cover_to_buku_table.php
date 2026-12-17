@@ -12,7 +12,7 @@ return new class extends Migration
     public function up(): void
     {
         Schema::table('buku', function (Blueprint $table) {
-            $table->enum('role', ['admin', 'mahasiswa'])->default('mahasiswa')->after('password');
+            $table->string('cover')->nullable()->after('stok');
         });
     }
 
@@ -22,7 +22,7 @@ return new class extends Migration
     public function down(): void
     {
         Schema::table('buku', function (Blueprint $table) {
-            $table->dropColumn('role');
+            $table->dropColumn('cover');
         });
     }
 };
